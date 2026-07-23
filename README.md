@@ -4,8 +4,116 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    /* Reset */
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      line-height:1.6;
+      background:#f4f4f9;
+      color:#333;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    /* Header */
+    header{
+      background:#4f46e5;
+      color:white;
+      padding:25px 0;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:2.5rem;
+    }
+
+    header p{
+      margin:8px 0 15px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 12px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    /* Sections */
+    .section{
+      padding:50px 0;
+    }
+
+    .section h2{
+      margin-bottom:20px;
+      color:#4f46e5;
+      text-align:center;
+    }
+
+    /* Cards */
+    .card{
+      background:white;
+      padding:20px;
+      margin:15px 0;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h3{
+      margin-bottom:10px;
+    }
+
+    /* Projects */
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+    }
+
+    /* Contact */
+    #contact p{
+      text-align:center;
+      margin:10px 0;
+    }
+
+    /* Footer */
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px 0;
+      margin-top:30px;
+    }
+
+    /* Responsive */
+    @media (max-width:768px){
+      header h1{
+        font-size:2rem;
+      }
+
+      nav{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
   <!-- Header -->
@@ -13,6 +121,7 @@
     <div class="container">
       <h1>Navya</h1>
       <p>Web Developer | CSE Student</p>
+
       <nav>
         <a href="#about">About</a>
         <a href="#education">Education</a>
@@ -22,7 +131,7 @@
     </div>
   </header>
 
-  <!-- About Section -->
+  <!-- About -->
   <section id="about" class="section">
     <div class="container">
       <h2>About Me</h2>
@@ -34,10 +143,11 @@
     </div>
   </section>
 
-  <!-- Education Section -->
+  <!-- Education -->
   <section id="education" class="section">
     <div class="container">
       <h2>Education</h2>
+
       <div class="card">
         <h3>B.Tech in Computer Science Engineering</h3>
         <p><strong>College:</strong> XYZ Engineering College</p>
@@ -52,7 +162,7 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
+  <!-- Projects -->
   <section id="projects" class="section">
     <div class="container">
       <h2>Projects</h2>
@@ -76,7 +186,7 @@
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- Contact -->
   <section id="contact" class="section">
     <div class="container">
       <h2>Contact</h2>
